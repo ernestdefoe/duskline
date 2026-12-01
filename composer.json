@@ -22,6 +22,9 @@
         "php": "^8.3",
         "flarum/core": "^2.0"
     },
+    "conflict": {
+        "ernestdefoe/wardrobe": "<1.1.7"
+    },
     "suggest": {
         "ernestdefoe/renown": "Levels, ranks, XP and Prestige on player cards and profiles.",
         "flarum/tags": "Tag tiles with an unread glow.",

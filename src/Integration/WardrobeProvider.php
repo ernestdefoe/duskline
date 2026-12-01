@@ -9,7 +9,7 @@
 
 namespace ErnestDefoe\Duskline\Integration;
 
-use Ernestdefoe\Wardrobe\ThemeRegistry;
+use ErnestDefoe\Wardrobe\ThemeRegistry;
 use Flarum\Foundation\AbstractServiceProvider;
 use Flarum\User\User;
 
