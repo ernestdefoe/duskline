@@ -43,21 +43,21 @@ html[data-duskline] {
       align-items: center;
       gap: 2px 6px;
 
-      > li { margin-right: 0; min-width: 0; }
+      > li { margin-inline-end: 0; min-width: 0; }
       > .item-discussion-views { position: static; }
     }
 
     // The list runs edge to edge on phones: no side borders or corners.
     .DiscussionList-discussions {
-      border-left: 0;
-      border-right: 0;
+      border-inline-start: 0;
+      border-inline-end: 0;
       border-radius: 0;
     }
 
     .DuskRoad-track {
       grid-template-columns: repeat(5, minmax(0, 1fr));
       .DuskRoad-stop:nth-child(-n+2) { display: none; }
-      &::before { left: 10%; right: 10%; }
+      &::before { inset-inline-start: 10%; inset-inline-end: 10%; }
       &::after { display: none; }
     }
 
@@ -76,8 +76,8 @@ html[data-duskline] {
     }
     .DuskHud {
       position: fixed;
-      left: 12px;
-      right: 12px;
+      inset-inline-start: 12px;
+      inset-inline-end: 12px;
       bottom: ~"calc(12px + env(safe-area-inset-bottom))";
       z-index: 260;
       height: 64px;
@@ -121,7 +121,7 @@ html[data-duskline] {
     .DuskHud-dot {
       position: absolute;
       top: 6px;
-      right: 10px;
+      inset-inline-end: 10px;
       width: 8px;
       height: 8px;
       border-radius: 50%;

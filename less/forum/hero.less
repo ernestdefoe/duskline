@@ -25,7 +25,7 @@ html[data-duskline] {
     overflow: hidden;
     background: #170F3A;
     color: #fff;
-    text-align: left;
+    text-align: start;
   }
   .DuskHero-media {
     position: absolute;
@@ -38,6 +38,11 @@ html[data-duskline] {
     position: absolute;
     inset: 0;
     background: linear-gradient(90deg, ~"rgba(14, 6, 26, .66)" 0%, ~"rgba(14, 6, 26, .28)" 50%, ~"rgba(14, 6, 26, 0)" 75%);
+
+    // Darkest behind the text, which starts on the right in a right-to-left forum.
+    &:dir(rtl) {
+      background: linear-gradient(270deg, ~"rgba(14, 6, 26, .66)" 0%, ~"rgba(14, 6, 26, .28)" 50%, ~"rgba(14, 6, 26, 0)" 75%);
+    }
   }
   .DuskHero-content {
     position: relative;

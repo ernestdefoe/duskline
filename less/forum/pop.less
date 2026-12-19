@@ -68,6 +68,11 @@ html[data-duskline] {
       background: linear-gradient(90deg, ~"color-mix(in srgb, var(--dusk-accent) 9%, transparent)", transparent 70%);
       box-shadow: inset 3px 0 0 var(--dusk-accent);
     }
+    // The edge and the glow start from the reading side.
+    &:hover:dir(rtl) {
+      background: linear-gradient(270deg, ~"color-mix(in srgb, var(--dusk-accent) 9%, transparent)", transparent 70%);
+      box-shadow: inset -3px 0 0 var(--dusk-accent);
+    }
   }
   .DiscussionListItem-title { letter-spacing: -.005em; }
 

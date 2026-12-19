@@ -99,7 +99,7 @@ html[data-duskline] {
     font-size: 12.5px;
   }
   &:not(#x-hi) .DuskRoad-all {
-    margin-left: auto;
+    margin-inline-start: auto;
     font-weight: 600;
     font-size: 13px;
     color: var(--dusk-accent);
@@ -116,12 +116,12 @@ html[data-duskline] {
       content: "";
       position: absolute;
       top: 10px;
-      left: ~"calc(100% / 14)";
+      inset-inline-start: ~"calc(100% / 14)";
       height: 3px;
       border-radius: 2px;
     }
     &::before {
-      right: ~"calc(100% / 14)";
+      inset-inline-end: ~"calc(100% / 14)";
       background: var(--dusk-line);
     }
     &::after {

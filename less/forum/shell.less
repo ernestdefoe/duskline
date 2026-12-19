@@ -52,8 +52,8 @@ html[data-duskline] {
   @media @tablet-up {
     .sideNav .Dropdown--select .Dropdown-menu > li > a,
     .sideNav .Dropdown--select .Dropdown-menu > li > .Button {
-      padding-left: 12px;
-      padding-right: 12px;
+      padding-inline-start: 12px;
+      padding-inline-end: 12px;
     }
   }
   .sideNav .Dropdown--select .Dropdown-menu > li.active > a, .sideNav .Dropdown--select .Dropdown-menu > li.active > .Button {
@@ -85,7 +85,7 @@ html[data-duskline] {
   // Here they sit in the info line and wrap, so every tag is readable.
   @media @tablet-up {
     .IndexPage, .UserPage, .DiscussionList--floatingTags {
-      .DiscussionListItem-title { margin-right: 0; }
+      .DiscussionListItem-title { margin-inline-end: 0; }
       .DiscussionListItem-info > .item-tags {
         position: static;
         max-width: none;
@@ -93,7 +93,7 @@ html[data-duskline] {
         overflow: visible;
         -webkit-mask-image: none;
         mask-image: none;
-        margin-right: 4px;
+        margin-inline-end: 4px;
       }
     }
   }
